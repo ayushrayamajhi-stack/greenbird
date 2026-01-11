@@ -9,8 +9,6 @@ const observer = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-// 2. Simple Tool Logic (Example: Meditation Timer)
-// You will add specific JS for your 20 pages here
 console.log("Green Bird ready for flight!");
 // breathe function
 function startBreathing() {
