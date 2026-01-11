@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Bird | University Wellness</title>
+    <!-- Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Icons Library (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <i data-lucide="bird"></i> GREEN BIRD
+        </div>
+        <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <!-- Dropdown for Mind (4 Pages) -->
+        <li class="dropdown">
+            <a href="mind-hub.html">Mind ▾</a>
+            <ul class="submenu">
+                <li><a href="meditation.html">Meditation</a></li>
+                <li><a href="journaling.html">Journaling</a></li>
+                <li><a href="stress.html">Stress Relief</a></li>
+                <li><a href="sleep.html">Sleep Science</a></li>
+            </ul>
+        </li>
+        <!-- Dropdown for Body (4 Pages) -->
+        <li class="dropdown">
+            <a href="body-hub.html">Body ▾</a>
+            <ul class="submenu">
+                <li><a href="fitness.html">Workouts</a></li>
+                <li><a href="yoga.html">Yoga Flow</a></li>
+                <li><a href="posture.html">Desk Posture</a></li>
+                <li><a href="cardio.html">Heart Health</a></li>
+            </ul>
+        </li>
+        <!-- Dropdown for Fuel (4 Pages) -->
+        <li class="dropdown">
+            <a href="fuel-hub.html">Fuel ▾</a>
+            <ul class="submenu">
+                <li><a href="recipes.html">Student Meals</a></li>
+                <li><a href="hydration.html">Water Tracker</a></li>
+                <li><a href="superfoods.html">Superfoods</a></li>
+                <li><a href="macros.html">Macro Calc</a></li>
+            </ul>
+        </li>
+    </ul>
+    <a href="mood-tracker.html" class="btn btn-primary">Check In</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">con
+            <span class="badge">Optimize Your Student Life</span>
+            <h1 class="reveal">Fly Towards a <br><span class="accent-text">Healthier You.</span></h1>
+            <p class="reveal">The all-in-one wellness sanctuary designed specifically for the modern university student. Balance your grades with your well-being.</p>
+            <div class="hero-btns reveal">
+                <a href="#explore" class="btn btn-primary">Explore Nests</a>
+                <a href="about.html" class="btn btn-secondary">Our Mission</a>
+            </div>
+        </div>
+        <div class="hero-image reveal">
+            <img src="assets/mindfulness.svg" alt="Wellness Illustration">
+        </div>
+    </header>
+
+    <!-- Bento Grid Section -->
+    <section class="bento-section" id="explore">
+        <div class="section-title">
+            <h2 class="reveal">Your Wellness Nests</h2>
+            <p class="reveal">Select a category to begin your transformation.</p>
+        </div>
+
+        <div class="bento-grid">
+            <!-- Large Card: Mind -->
+            <div class="bento-item large reveal">
+                <div class="icon-box"><i data-lucide="brain"></i></div>
+                <h3>The Mindful Nest</h3>
+                <p>Reduce exam stress and improve focus through guided meditation and mental exercises.</p>
+                <a href="mind-hub.html" class="arrow-link">Explore Mind <i data-lucide="move-right"></i></a>
+            </div>
+
+            <!-- Wide Card: Body -->
+            <div class="bento-item wide reveal">
+                <div class="icon-box"><i data-lucide="dumbbell"></i></div>
+                <div class="content">
+                    <h3>Active Wing</h3>
+                    <p>Bodyweight routines you can do in a dorm room.</p>
+                </div>
+                <a href="body-hub.html" class="btn-circle"><i data-lucide="plus"></i></a>
+            </div>
+
+            <!-- Small Card: Fuel -->
+            <div class="bento-item reveal">
+                <div class="icon-box"><i data-lucide="leaf"></i></div>
+                <h3>Fuel</h3>
+                <p>Budget-friendly student recipes.</p>
+                <a href="fuel-hub.html" class="arrow-link"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+
+            <!-- Small Card: Sleep -->
+            <div class="bento-item reveal">
+                <div class="icon-box"><i data-lucide="moon"></i></div>
+                <h3>Quiet Perch</h3>
+                <p>Optimize your sleep cycle.</p>
+                <a href="sleep.html" class="arrow-link"><i data-lucide="arrow-up-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><i data-lucide="bird"></i> GREEN BIRD</div>
+                <p>Helping students fly higher through health.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Green Bird Wellness. Built for University Excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
